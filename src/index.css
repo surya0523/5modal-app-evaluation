@@ -1,0 +1,27 @@
+/* App container background gradient */
+.app-container {
+  background: linear-gradient(135deg, #f63b79, #b91010); /* Blue to Green */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Center modal horizontally as well */
+.modal-dialog {
+  margin: auto !important;
+}
+
+/* Modal body background softer */
+.modal-content {
+  border-radius: 12px;
+  background: #f9fafb;
+}
+
+/* Result box styling */
+.result-box {
+  max-width: 350px;
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  color: #1e293b;
+}
